@@ -29,7 +29,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-F2B44C?style=for-the-badge&logo=googlechrome&logoColor=0B0E14)](https://[twojlogin].github.io/portfolio)
 [![Email](https://img.shields.io/badge/Napisz_do_mnie-0B0E14?style=for-the-badge&logo=maildotru&logoColor=F2B44C)](mailto:[twoj@email.pl])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0E14?style=for-the-badge&logo=linkedin&logoColor=F2B44C)](https://linkedin.com/in/[twojlinkedin])
 
 </div>
 
