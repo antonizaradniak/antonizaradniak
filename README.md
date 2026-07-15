@@ -17,9 +17,9 @@
 
 <div align="center">
 
-# Cześć, jestem [Antoni] 👋
+# Cześć, jestem Antoni 👋
 
-### Front-end Developer · [Krotoszyn] / zdalnie
+### Front-end Developer · Krotoszyn / zdalnie
 
 <!-- Animowany napis. Dopasowany do Twojego portfolio (ta sama czcionka i kolor).
      Zdania po "lines=" możesz zmienić — rozdzielaj je średnikiem, spacje zapisuj jako "+" -->
@@ -91,6 +91,6 @@ Tworzę strony internetowe dla lokalnych firm i małych przedsiębiorców — ta
 
 ### Masz pomysł na stronę? Napisz — odpowiadam w 24h.
 
-**[[antonizarad@o2.pl]](mailto:[antonizarad@o2.pl])**
+**[antonizarad@o2.pl](mailto:[antonizarad@o2.pl])**
 
 </div>
